@@ -1,0 +1,30 @@
+{
+  "winner_type": "cnn",
+  "winner_label": "CNN",
+  "classes": [
+    "lucuma",
+    "chirimoya",
+    "aguaymanto",
+    "aji_amarillo",
+    "rocoto",
+    "maiz_morado"
+  ],
+  "trad": {
+    "lucuma": "Lúcuma",
+    "chirimoya": "Chirimoya",
+    "aguaymanto": "Aguaymanto",
+    "aji_amarillo": "Ají amarillo",
+    "rocoto": "Rocoto",
+    "maiz_morado": "Maíz morado"
+  },
+  "img_size": [
+    128,
+    128
+  ],
+  "ml_representation": "RGB",
+  "ml_algorithm": "Random Forest",
+  "f1_macro_ml": 0.5484562679035295,
+  "f1_macro_cnn": 0.5891513427408609,
+  "accuracy_ml": 0.5587301587301587,
+  "accuracy_cnn": 0.5904761904761905
+}
