@@ -23,8 +23,8 @@
   ],
   "ml_representation": "RGB",
   "ml_algorithm": "Random Forest",
-  "f1_macro_ml": 0.5484562679035295,
-  "f1_macro_cnn": 0.5891513427408609,
-  "accuracy_ml": 0.5587301587301587,
-  "accuracy_cnn": 0.5904761904761905
+  "f1_macro_ml": 0.6022600349419089,
+  "f1_macro_cnn": 0.6830411726243314,
+  "accuracy_ml": 0.6230031948881789,
+  "accuracy_cnn": 0.6837060702875399
 }
